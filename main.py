@@ -52,7 +52,7 @@ def solve_one(n, grid, less):
             if grid[r][c]:
                 continue
             mask = candidates(r, c)
-            count = bin(mask).count("1")
+            count = mask.bit_count()
             if count == 0:
                 return False
             if count < best_count:
